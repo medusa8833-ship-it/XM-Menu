@@ -15,7 +15,7 @@ This is a private repository for personal use and testing.
 - **Dances:** an emote wheel with 128 dances
 - **Camera:** free camera, field of view and scene tools
 - **Interface:** mouse or keyboard control, colour themes, and a key of your choice for almost any feature
-- **Languages:** the installer is in Turkish; the menu's language can be changed in its settings
+- **Languages:** a new install starts in English; switch to Turkish or one of nine other languages in the menu's settings. An update keeps the language you use
 
 ## Supported launchers
 
@@ -33,17 +33,17 @@ Made for game build 1.0.2.1 on Windows 10 or 11.
 1. Open [Releases](../../releases) and download `XM-Menu-<version>.rar` from the newest release that has it.
 2. Extract the whole archive to a folder. Don't run it from inside the archive.
 3. Close the game and every launcher.
-4. Run `KUR.bat` ("install"). It lists the launchers it found.
+4. Run `INSTALL.bat`. It lists the launchers it found.
 5. Press Enter to install to all of them, or type a number to pick one.
 
 **Coroq needs one more step:** open the game's page, go to the **Mods** tab and turn on **ViceHook**.
 
-If a launcher isn't found, start it once, close it and try again. You can also drag the launcher's folder onto `KUR.bat`.
+If a launcher isn't found, start it once, close it and try again. You can also drag the launcher's folder onto `INSTALL.bat`.
 
 ## Update
 
 1. Close the game and every launcher.
-2. Run `GUNCELLE.bat` ("update") in the folder you extracted.
+2. Run `UPDATE.bat` in the folder you extracted.
 
 It checks this repository for the newest release, downloads only the parts that changed, verifies them and updates every launcher that is behind. Your settings, outfits and homes are kept.
 
@@ -57,7 +57,7 @@ The first run asks to install [GitHub CLI](https://cli.github.com) and to sign i
 
 ## Uninstall
 
-Run `KALDIR.bat` ("remove") and choose a launcher.
+Run `UNINSTALL.bat` and choose a launcher.
 
 ## Release files
 
@@ -76,6 +76,6 @@ Run `KALDIR.bat` ("remove") and choose a launcher.
 
 ## Credits
 
-XM-Menu is based on [Kerosene](https://github.com/ACDevkit/Kerosene) (MIT) and uses [ViceHook](https://github.com/0x000NULL/vicehook) (MIT), SDL3 (zlib) and the VI Emotes engine (MIT). Their licences are in the `lisanslar` folder of the package.
+XM-Menu is based on [Kerosene](https://github.com/ACDevkit/Kerosene) (MIT) and uses [ViceHook](https://github.com/0x000NULL/vicehook) (MIT), SDL3 (zlib) and the VI Emotes engine (MIT). Their licences are in the `licenses` folder of the package.
 
 Not affiliated with or endorsed by Rockstar Games or Take-Two Interactive.
