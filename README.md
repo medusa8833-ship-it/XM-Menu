@@ -2,8 +2,6 @@
 
 A mod menu for the unofficial GTA VI PC builds, for **offline single player only**. One installer finds the launchers on your PC and sets the menu up in each of them. One script keeps it up to date.
 
-This is a private repository for personal use and testing.
-
 ## What's inside
 
 - **Player:** god mode options, noclip, abilities and speed settings
@@ -22,7 +20,7 @@ This is a private repository for personal use and testing.
 | Launcher | Menu key |
 | --- | --- |
 | LarpMoreBetter (LMB) | F4 |
-| VODKA | F4 |
+| VODKA and VODKA Continued | F4 |
 | Coroq | F4 |
 | Darner | F6 |
 
@@ -47,7 +45,9 @@ If a launcher isn't found, start it once, close it and try again. You can also d
 
 It checks this repository for the newest release, downloads only the parts that changed, verifies them and updates every launcher that is behind. Your settings, outfits and homes are kept.
 
-The first run asks to install [GitHub CLI](https://cli.github.com) and to sign in once in your browser. That's needed because the repository is private.
+No GitHub account or sign-in is needed.
+
+**If `UPDATE.bat` asks you to sign in,** your folder has the older updater. Download `XM-Menu-Updater.zip` from the newest release that has it, extract it into your `XM-Menu-Setup` folder, replace the files and run `UPDATE.bat` again.
 
 ## Use
 
@@ -64,6 +64,7 @@ Run `UNINSTALL.bat` and choose a launcher.
 | File | What it is |
 | --- | --- |
 | `XM-Menu-<version>.rar` | Full package for a first install |
+| `XM-Menu-Updater.zip` | Replaces an older updater that asks for a sign-in |
 | `temel.zip` | The menu and installer, used by the updater |
 | `danslar.zip` | The dances, used by the updater |
 | `surum.json` | Version details, used by the updater |
