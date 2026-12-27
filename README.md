@@ -64,9 +64,9 @@ Run `UNINSTALL.bat` and choose a launcher.
 | File | What it is |
 | --- | --- |
 | `XM-Menu.rar` | **The only file you need.** The whole menu with the dances and everything else |
-| `temel.zip` | Used by `UPDATE.bat`, don't download |
-| `danslar.zip` | Used by `UPDATE.bat`, don't download |
-| `surum.json` | Used by `UPDATE.bat`, don't download |
+| `menu.zip` | Used by `UPDATE.bat`, don't download |
+| `dances.zip` | Used by `UPDATE.bat`, don't download |
+| `version.json` | Used by `UPDATE.bat`, don't download |
 
 ## Troubleshooting
 
