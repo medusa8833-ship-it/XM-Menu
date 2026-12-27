@@ -74,8 +74,8 @@ Run `UNINSTALL.bat` and choose a launcher.
 - **The installer says something is open:** close the game and the launcher, then run it again.
 - **Something else is wrong:** look at `ViceHook.log` in the launcher's `mods` folder. It starts fresh each time the game starts.
 
-## Credits
+## Licences
 
-XM-Menu is based on [Kerosene](https://github.com/ACDevkit/Kerosene) (MIT) and uses [ViceHook](https://github.com/0x000NULL/vicehook) (MIT), SDL3 (zlib) and the VI Emotes engine (MIT). Their licences are in the `licenses` folder of the package.
+Some parts are open source. Their licences are in the `licenses` folder of the package.
 
 Not affiliated with or endorsed by Rockstar Games or Take-Two Interactive.
