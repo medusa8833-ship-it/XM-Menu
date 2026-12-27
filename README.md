@@ -28,7 +28,7 @@ Made for game build 1.0.2.1 on Windows 10 or 11.
 
 ## Install
 
-1. Open [Releases](../../releases) and download `XM-Menu-<version>.rar` from the newest release that has it.
+1. Open [Releases](../../releases) and download `XM-Menu.rar` from the newest release that has it.
 2. Extract the whole archive to a folder. Don't run it from inside the archive.
 3. Close the game and every launcher.
 4. Run `INSTALL.bat`. It lists the launchers it found.
@@ -63,7 +63,7 @@ Run `UNINSTALL.bat` and choose a launcher.
 
 | File | What it is |
 | --- | --- |
-| `XM-Menu-<version>.rar` | Full package for a first install |
+| `XM-Menu.rar` | Full package for a first install |
 | `XM-Menu-Updater.zip` | Replaces an older updater that asks for a sign-in |
 | `temel.zip` | The menu and installer, used by the updater |
 | `danslar.zip` | The dances, used by the updater |
