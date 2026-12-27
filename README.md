@@ -47,7 +47,7 @@ It checks this repository for the newest release, downloads only the parts that 
 
 No GitHub account or sign-in is needed.
 
-**If `UPDATE.bat` asks you to sign in,** your folder has the older updater. Download `XM-Menu-Updater.zip` from the newest release that has it, extract it into your `XM-Menu-Setup` folder, replace the files and run `UPDATE.bat` again.
+**If `UPDATE.bat` asks you to sign in,** your folder has an older updater. Download the newest `XM-Menu.rar` once and run its `INSTALL.bat`.
 
 ## Use
 
@@ -63,11 +63,10 @@ Run `UNINSTALL.bat` and choose a launcher.
 
 | File | What it is |
 | --- | --- |
-| `XM-Menu.rar` | Full package for a first install |
-| `XM-Menu-Updater.zip` | Replaces an older updater that asks for a sign-in |
-| `temel.zip` | The menu and installer, used by the updater |
-| `danslar.zip` | The dances, used by the updater |
-| `surum.json` | Version details, used by the updater |
+| `XM-Menu.rar` | **The only file you need.** The whole menu with the dances and everything else |
+| `temel.zip` | Used by `UPDATE.bat`, don't download |
+| `danslar.zip` | Used by `UPDATE.bat`, don't download |
+| `surum.json` | Used by `UPDATE.bat`, don't download |
 
 ## Troubleshooting
 
