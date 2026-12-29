@@ -13,7 +13,7 @@ A mod menu for the unofficial GTA VI PC builds, for **offline single player only
 - **Music:** Spotify, YouTube and internet radio as car radio stations, with their own app on the phone
 - **Wheels:** 128 dances, facial expressions, and a clothes wheel that takes pieces off and puts them back on
 - **Camera:** free camera, field of view and scene tools
-- **Interface:** mouse or keyboard control, colour themes, and a key of your choice for almost any feature
+- **Interface:** mouse or keyboard control, undo and redo, colour themes, and a key of your choice for almost any feature
 - **Languages:** a new install starts in English; switch to Turkish or one of nine other languages in the menu's settings. An update keeps the language you use
 
 ## Supported launchers
