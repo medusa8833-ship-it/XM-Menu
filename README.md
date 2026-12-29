@@ -5,12 +5,13 @@ A mod menu for the unofficial GTA VI PC builds, for **offline single player only
 ## What's inside
 
 - **Player:** god mode options, noclip, abilities and speed settings
-- **Wardrobe:** a character editor for Jason and Lucia, saved outfits, body and face sliders
+- **Wardrobe:** a character editor for Jason and Lucia, saved outfits, body and face sliders, every salon style, and a wardrobe in your car's trunk
 - **Weapons:** loadouts, custom builds, rapid fire, and dual wield with both arms aiming and both guns reloading
 - **Vehicles:** spawner, special and tuned versions, digital speedometer
 - **World:** time, weather, traffic, crowds and police
 - **Homes and garages:** buy, edit and store your cars
-- **Dances:** an emote wheel with 128 dances
+- **Music:** Spotify, YouTube and internet radio as car radio stations, with their own app on the phone
+- **Wheels:** 128 dances, facial expressions, and a clothes wheel that takes pieces off and puts them back on
 - **Camera:** free camera, field of view and scene tools
 - **Interface:** mouse or keyboard control, colour themes, and a key of your choice for almost any feature
 - **Languages:** a new install starts in English; switch to Turkish or one of nine other languages in the menu's settings. An update keeps the language you use
